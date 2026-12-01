@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "uv run zdx serve --generate --docs-dir . --manifest api_manifest.yaml --on-error warn",
     "build": "uv run zdx generate --docs-dir . --manifest api_manifest.yaml --on-error warn && uv run mkdocs build -f mkdocs.yml",
-    "check": "uv run zdx generate --docs-dir . --manifest api_manifest.yaml --on-error warn && uv run mkdocs build -f mkdocs.yml",
+    "check": "npm run build && uv run python scripts/check_discovery.py",
     "docker:build": "docker compose build docs-tigrbl-com",
     "dns:plan": "npmctl plan desired-state/dns.yaml --owner docs-tigrbl-com",
     "dns:apply": "npmctl apply desired-state/dns.yaml --owner docs-tigrbl-com",

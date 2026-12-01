@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {{ super() }}
+  {% if discovery %}
+    <meta property="og:title" content="{{ discovery.title | e }}">
+    <meta property="og:description" content="{{ discovery.description | e }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ discovery.url | e }}">
+    <meta property="og:site_name" content="{{ config.site_name | e }}">
+    <meta property="og:image" content="{{ discovery.image | e }}">
+    <meta property="og:image:secure_url" content="{{ discovery.image | e }}">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="{{ config.site_name | e }} documentation">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{ discovery.title | e }}">
+    <meta name="twitter:description" content="{{ discovery.description | e }}">
+    <meta name="twitter:image" content="{{ discovery.image | e }}">
+    <meta name="twitter:image:alt" content="{{ config.site_name | e }} documentation">
+    <script type="application/ld+json">{{ discovery.graph | tojson }}</script>
+  {% endif %}
+{% endblock %}
