@@ -1,8 +1,13 @@
-site_name: Tigrbl
+site_name: Tigrbl Documentation
+site_url: https://docs.tigrbl.com/
+site_description: Guides and API reference for the schema-first Tigrbl Python framework.
+hooks:
+  - scripts/discovery.py
 repo_url: https://github.com/swarmauri/swarmauri-sdk/tree/mono/dev/pkgs/standards/tigrbl
 repo_name: tigrbl
 copyright: Copyright &copy; 2025 Swarmauri
 theme:
+  custom_dir: overrides
   name: material
   logo: assets/tigrbl_logo.png
   favicon: assets/tigrbl_logo.png
@@ -95,4 +100,12 @@ extra:
     link: https://github.com/swarmauri/swarmauri-sdk
 nav:
 - Home: index.md
-- API: api/
+- Getting Started: home/index.md
+- Guides: guide/index.md
+- Release Notes: news/index.md
+- API:
+  - Framework: api/tigrbl/index.md
+  - Client: api/tigrbl_client/index.md
+  - Authentication: api/tigrbl_auth/index.md
+  - Key Management: api/tigrbl_kms/index.md
+  - Authentication Overview: tigrbl_auth_overview.md

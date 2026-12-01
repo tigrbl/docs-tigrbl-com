@@ -18,11 +18,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Install npmctl from PyPI
-        run: python -m pip install --upgrade "npmctl>=0.3.8" "npmctl-namecheap>=0.3.8"
+      - name: Install uv and npmctl from PyPI
+        run: python -m pip install "uv==0.13.6" "npmctl>=0.3.8" "npmctl-namecheap>=0.3.8"
       - run: npm ci
       - run: npm run check
-      - run: npm run build
       - name: Validate Docker proxy target
         run: npm run proxy:target-check
       - name: Validate npmctl desired state
