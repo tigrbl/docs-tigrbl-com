@@ -9,8 +9,8 @@ copyright: Copyright &copy; 2025 Swarmauri
 theme:
   custom_dir: overrides
   name: material
-  logo: assets/tigrbl_logo.png
-  favicon: assets/tigrbl_logo.png
+  logo: assets/tigrbl-site-mark.png
+  favicon: assets/tigrbl-site-mark.png
   palette:
     - scheme: slate
       toggle:
