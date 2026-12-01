@@ -1,7 +1,7 @@
 plugins:
   social:
     cards_layout_options:
-      logo: assets/tigrbl_logo.png
+      logo: assets/tigrbl-site-mark.png
   typeset:
 markdown_extensions:
   material.extensions.preview:
